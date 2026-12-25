@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The card clips its contents to its rounded outline. Show the central 64% of the 16:9 image. -->
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:inset="-28%"
+    android:drawable="@drawable/dusk_dualsense" />
